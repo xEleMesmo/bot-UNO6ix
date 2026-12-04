@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Política de Privacidade – Bot de UNO</title>
+<title>Política de Privacidade – UNO6ix</title>
 <style>
 :root{--bg:#fff;--fg:#1d1d1f;--mut:#5f6368;--ac:#c0392b;--line:#e3e3e6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1b1f;--fg:#ececf0;--mut:#a0a0aa;--ac:#ff6b5b;--line:#34343b}}
@@ -21,47 +21,59 @@ a{color:var(--ac)}
 <body>
 <main>
 <h1>Política de Privacidade</h1>
-<p class="mut">Bot de UNO para Discord · Última atualização: 7 de novembro de 2026</p>
+<p class="mut">UNO6ix, bot de UNO para Discord · Versão do jogo: V2.10 · Última atualização: 3 de dezembro de 2026</p>
 
-<p>Esta política explica quais dados o Bot de UNO (“Bot”) coleta, por que, e como você pode exercer seus direitos, em conformidade com a Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018).</p>
+<p>Esta política explica quais dados o UNO6ix (“Bot”) coleta e usa, tanto no Discord quanto na sala do navegador, por que, e como você pode exercer seus direitos, em conformidade com a Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018).</p>
 
 <h2>1. Dados que coletamos</h2>
+<p><strong>Armazenados de forma contínua:</strong></p>
 <ul>
-<li><strong>Armazenado de forma permanente:</strong> apenas o ID de usuário do Discord e o número de vitórias de cada jogador, usados no ranking (comando <code>!rankuno</code>).</li>
-<li><strong>Armazenado temporariamente (cache):</strong> dados da partida em andamento, como jogadores, cartas e turnos, e IDs do servidor e do canal. Tudo é descartado ao fim da partida, e o Bot limpa as mensagens da partida no canal.</li>
-<li><strong>Nome e foto de perfil:</strong> obtidos do Discord apenas para marcar jogadores no ranking e exibir a foto do vencedor ao fim da partida. Não são armazenados pelo Bot.</li>
-<li><strong>Comandos:</strong> o Bot processa apenas comandos e interações direcionados a ele. Ele não lê nem armazena o conteúdo de conversas comuns.</li>
-
+<li><strong>Ranking:</strong> o ID de usuário do Discord e o número de vitórias de cada jogador, separados por servidor (comando <code>!rankuno</code> e botão Rank).</li>
+<li><strong>Licença do servidor:</strong> o ID do servidor e o prazo de validade da licença contratada.</li>
+<li><strong>Configuração das mesas:</strong> IDs do servidor, do canal e da mensagem do painel, e o modo de jogo escolhido.</li>
 </ul>
-<p>Não coletamos e-mail, telefone, endereço, dados financeiros ou outros dados pessoais sensíveis por meio do Bot.</p>
-<p><strong>Permissões:</strong> ao entrar em um servidor, o Bot solicita o cargo de administrador para funcionar corretamente (enviar mensagens, gerenciar mensagens da partida e marcar usuários). Ele usa essas permissões somente para jogar UNO, e não acessa nem armazena conversas, canais privados ou outras informações do servidor.</p>
-
-<h2>2. Para que usamos</h2>
+<p><strong>Armazenados temporariamente:</strong></p>
 <ul>
-<li>Executar as partidas, mostrar o ranking de vitórias e exibir a foto do vencedor.</li>
-<li>Manter, corrigir e melhorar o Bot e prevenir abusos.</li>
+<li><strong>Partida em andamento:</strong> jogadores, cartas, turnos, bots, figurinhas e histórico da partida. Tudo é descartado ao fim da partida, e o Bot limpa as mensagens do jogo no canal.</li>
+<li><strong>Acesso à sala no navegador:</strong> o link é gerado com um código temporário. Para garantir que ele só funcione em um aparelho e só para quem está no canal, o Bot guarda por algumas horas um registro de acesso com identificadores em formato protegido (hash), o ID do usuário e o do canal. Esses registros expiram e são apagados automaticamente.</li>
+</ul>
+<p><strong>Dados lidos do Discord e não armazenados:</strong> nome e foto de perfil, usados para mostrar os jogadores na mesa, marcar os usuários no ranking e exibir a foto do vencedor no fim da partida.</p>
+<p><strong>Cookie técnico:</strong> a sala no navegador usa um cookie estritamente necessário para ligar o link ao seu aparelho. Não usamos cookies de publicidade, análise ou rastreamento.</p>
+<p><strong>Dados técnicos de acesso:</strong> como qualquer site, o servidor que entrega a página recebe o endereço IP e informações do navegador. O Bot não os usa para identificar ou rastrear você, e eles podem constar nos registros técnicos do provedor de hospedagem.</p>
+<p><strong>Login com Discord (opcional):</strong> se o modo de acesso estrito estiver ativado, a sala do navegador pede que você entre com o Discord para confirmar que a conta é a dona do link. Recebemos apenas a identificação da conta (ID), nunca a sua senha.</p>
+
+<h2>2. Mensagens e conversas</h2>
+<p>O Bot não lê nem armazena o conteúdo de conversas comuns. Em canais com mesa instalada, ele recebe as mensagens apenas para verificar se são comandos ou ações do jogo e apagar as demais, sem guardar o conteúdo. Nos outros canais, o Bot processa somente comandos e interações direcionados a ele.</p>
+
+<h2>3. Pagamentos</h2>
+<p>As licenças são pagas por Pix, processadas pelo Mercado Pago. O Bot recebe do Mercado Pago apenas a confirmação do status do pagamento para ativar a licença do servidor. Não vemos nem guardamos dados de cartão, conta bancária ou chave Pix de quem paga. O QR Code e o código “copia e cola” são enviados em mensagem privada para quem faz a compra e são apagados quando o pagamento é aprovado ou a compra é cancelada. O Mercado Pago trata os dados da transação conforme a política de privacidade dele.</p>
+
+<h2>4. Para que usamos</h2>
+<ul>
+<li>Executar as partidas no Discord e no navegador, mostrar o ranking e exibir a foto do vencedor.</li>
+<li>Ativar e controlar a licença do servidor.</li>
+<li>Proteger os links e as mesas contra acesso indevido, abusos e fraudes.</li>
+<li>Manter, corrigir e melhorar o Bot.</li>
 <li>Cumprir obrigações legais, quando necessário.</li>
 </ul>
+<p>Nossas bases legais são a execução do serviço que você ou seu servidor solicitou, o legítimo interesse (segurança, prevenção a fraudes e abusos, ranking) e o cumprimento de obrigação legal.</p>
 
-<h2>3. Compartilhamento</h2>
-<p>Não vendemos nem alugamos dados pessoais. Os dados ficam em servidores do provedor de hospedagem (Bronxys Host) e são processados pelo Discord, conforme as regras e a política de privacidade do próprio Discord. Poderemos divulgar dados se houver ordem legal.</p>
+<h2>5. Compartilhamento</h2>
+<p>Não vendemos nem alugamos dados pessoais. Os dados circulam apenas entre os serviços necessários para o Bot funcionar: o <strong>Discord</strong> (conforme a política dele), o <strong>Mercado Pago</strong> (pagamentos) e o provedor de hospedagem <strong>Bronxys Host</strong>, onde ficam os arquivos do Bot. Poderemos divulgar dados se houver ordem legal.</p>
 
-<h2>4. Armazenamento e segurança</h2>
-<p>Adotamos medidas razoáveis para proteger os dados, mas nenhum sistema é totalmente seguro. Os dados temporários da partida são descartados ao fim do jogo. A contagem de vitórias é mantida até você pedir a exclusão ou até o Bot ser encerrado.</p>
+<h2>6. Armazenamento, retenção e segurança</h2>
+<p>Adotamos medidas razoáveis para proteger os dados, como links temporários, vínculo ao aparelho e verificação de acesso ao canal, mas nenhum sistema é totalmente seguro. Os dados temporários são descartados conforme descrito acima. A contagem de vitórias e os dados da licença são mantidos até você ou o administrador do servidor pedirem a exclusão, ou até o Bot ser encerrado.</p>
 
-<h2>5. Seus direitos</h2>
-<p>Você pode solicitar confirmação de tratamento, acesso, correção, anonimização ou exclusão dos seus dados, além de revogar consentimento, conforme a LGPD. Envie o pedido para o contato abaixo informando seu ID de usuário do Discord.</p>
+<h2>7. Seus direitos</h2>
+<p>Você pode solicitar confirmação de tratamento, acesso, correção, anonimização ou exclusão dos seus dados, além de revogar consentimento, conforme a LGPD. Envie o pedido para o contato abaixo informando seu ID de usuário do Discord e, se for o caso, o ID do servidor. Administradores de servidor também podem pedir a exclusão dos dados do servidor ao remover o Bot.</p>
 
-<h2>6. Crianças e adolescentes</h2>
+<h2>8. Crianças e adolescentes</h2>
 <p>O Bot segue a idade mínima do Discord e não é direcionado a menores de 13 anos. Se identificarmos dados de uma criança coletados indevidamente, eles serão excluídos.</p>
 
-<h2>7. Uso futuro por outros servidores</h2>
-<p>Caso o Bot seja disponibilizado a outros servidores por aluguel ou assinatura, os dados de cada servidor serão tratados de forma separada e usados somente para o funcionamento do Bot naquele servidor. Se alguma coleta nova for necessária (como dados de pagamento via processador terceirizado), esta política será atualizada.</p>
+<h2>9. Alterações</h2>
+<p>Esta política pode ser atualizada, por exemplo quando o jogo ganhar novos recursos. A data e a versão do jogo no topo indicam a edição vigente.</p>
 
-<h2>8. Alterações</h2>
-<p>Esta política pode ser atualizada. A data no topo indica a versão vigente.</p>
-
-<h2>9. Contato</h2>
+<h2>10. Contato</h2>
 <p>Dúvidas ou solicitações: <a href="mailto:jrcopa13@gmail.com">jrcopa13@gmail.com</a>.</p>
 </main>
 </body>
