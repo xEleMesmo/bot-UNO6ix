@@ -21,7 +21,7 @@ a{color:var(--ac)}
 <body>
 <main>
 <h1>Política de Privacidade</h1>
-<p class="mut">BOT6ix, bot de jogos para Discord (UNO6ix e Magnata Brasil) · Versão do bot: V2.21 · Última atualização: 6 de dezembro de 2026</p>
+<p class="mut">BOT6ix, bot de jogos para Discord (UNO6ix e Magnata Brasil) · Versão do bot: V2.46 · Última atualização: 11 de dezembro de 2026</p>
 
 <p>Esta política explica quais dados o BOT6ix (“Bot”) coleta e usa nos jogos UNO6ix e Magnata Brasil, tanto no Discord quanto nas páginas do navegador, por que, e como você pode exercer seus direitos, em conformidade com a Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018).</p>
 
@@ -34,13 +34,14 @@ a{color:var(--ac)}
 </ul>
 <p><strong>Armazenados temporariamente:</strong></p>
 <ul>
-<li><strong>Partidas:</strong> jogadores (ID e nome de exibição do Discord), cartas, dinheiro e propriedades fictícios, turnos, bots, negociações, figurinhas e histórico da partida. No UNO, tudo é descartado ao fim da partida. No Magnata Brasil, a mesa fica salva para continuar após reinícios do Bot e é apagada quando a mesa é resetada, recriada ou o canal é desvinculado.</li>
-<li><strong>Acesso à sala do UNO no navegador:</strong> o link é gerado com um código temporário. Para garantir que ele só funcione para quem está no canal, o Bot guarda por algumas horas um registro de acesso com identificadores em formato protegido (hash), o ID do usuário e o do canal. Esses registros expiram e são apagados automaticamente.</li>
-<li><strong>Login com Discord:</strong> o Magnata Brasil (e o UNO, quando o login estiver ativado) pede que você entre com o Discord. Recebemos apenas a identificação da conta (ID, nome de usuário e nome de exibição), nunca a sua senha nem seu e-mail. O Bot guarda uma sessão de login por até 7 dias, com o identificador da sessão em formato protegido (hash), o seu ID e o nome de exibição; depois disso ela expira e é apagada.</li>
-<li><strong>Verificação de membro:</strong> a cada acesso, o Bot consulta o Discord para confirmar se você é membro do servidor da mesa. O resultado fica em memória por cerca de 2 minutos e não é gravado.</li>
+<li><strong>Partidas:</strong> jogadores (ID e nome de exibição do Discord), cartas, dinheiro e propriedades fictícios, turnos, bots, negociações, figurinhas e histórico da partida. No UNO, tudo é descartado ao fim da partida ou quando a mesa é resetada. No Magnata Brasil, a mesa fica salva para continuar após reinícios do Bot e é apagada quando a mesa é resetada, recriada ou o canal é desvinculado.</li>
+<li><strong>Espectadores do UNO:</strong> quem abre a mesa do UNO sem jogar entra como espectador e <strong>vê as cartas dos jogadores</strong> durante a partida. O Bot não grava essa visualização; ela é mostrada em tempo real e descartada junto com a partida.</li>
+<li><strong>Acesso à mesa do UNO no navegador:</strong> depois do login com o Discord, o Bot cria um acesso pessoal para o seu aparelho. Para garantir que ele só funcione para quem pode ver o canal, o Bot guarda por algumas horas um registro de acesso com identificadores em formato protegido (hash), o ID do usuário e o do canal. Esses registros expiram e são apagados automaticamente.</li>
+<li><strong>Login com Discord:</strong> o UNO6ix e o Magnata Brasil pedem que você entre com o Discord. Recebemos apenas a identificação da conta (ID, nome de usuário e nome de exibição), nunca a sua senha nem seu e-mail. O Bot guarda uma sessão de login por até 7 dias, com o identificador da sessão em formato protegido (hash), o seu ID e o nome de exibição; depois disso ela expira e é apagada.</li>
+<li><strong>Verificação de membro:</strong> a cada acesso, o Bot consulta o Discord para confirmar se você é membro do servidor da mesa e se pode ver o canal. O resultado fica em memória por cerca de 2 minutos e não é gravado.</li>
 </ul>
 <p><strong>Dados lidos do Discord e não armazenados:</strong> foto de perfil e nomes usados para mostrar os jogadores na mesa, marcar os usuários no ranking e exibir a foto do vencedor no fim da partida.</p>
-<p><strong>Cookies técnicos:</strong> as páginas do jogo usam cookies estritamente necessários para manter o acesso (sala do UNO) e a sessão de login (Magnata Brasil). Não usamos cookies de publicidade, análise ou rastreamento. Preferências locais, como o som ligado ou desligado, ficam só no seu navegador.</p>
+<p><strong>Cookies técnicos:</strong> as páginas do jogo usam cookies estritamente necessários para manter o acesso e a sessão de login. Não usamos cookies de publicidade, análise ou rastreamento. Preferências locais, como o som ligado ou desligado e o tema visual, ficam só no seu navegador.</p>
 <p><strong>Dados técnicos de acesso:</strong> como qualquer site, o servidor que entrega a página recebe o endereço IP e informações do navegador. O Bot usa o IP apenas por alguns minutos para limitar tentativas excessivas e não o usa para identificar ou rastrear você; ele pode constar nos registros técnicos do provedor de hospedagem.</p>
 
 <h2>2. Mensagens e conversas</h2>
@@ -51,7 +52,8 @@ a{color:var(--ac)}
 
 <h2>4. Para que usamos</h2>
 <ul>
-<li>Executar as partidas no Discord e no navegador, mostrar o ranking e exibir a foto do vencedor.</li>
+<li>Executar as partidas no navegador e no Discord, mostrar o ranking e exibir a foto do vencedor.</li>
+<li>Permitir que espectadores acompanhem as partidas do UNO.</li>
 <li>Garantir que só membros do servidor entrem nas mesas e que cada pessoa jogue com a própria conta.</li>
 <li>Ativar e controlar a licença do servidor.</li>
 <li>Proteger os links e as mesas contra acesso indevido, abusos e fraudes.</li>
@@ -61,7 +63,7 @@ a{color:var(--ac)}
 <p>Nossas bases legais são a execução do serviço que você ou seu servidor solicitou, o legítimo interesse (segurança, prevenção a fraudes e abusos, ranking) e o cumprimento de obrigação legal.</p>
 
 <h2>5. Compartilhamento</h2>
-<p>Não vendemos nem alugamos dados pessoais. Os dados circulam apenas entre os serviços necessários para o Bot funcionar: o <strong>Discord</strong> (login e verificação de membros, conforme a política dele), o <strong>Mercado Pago</strong> (pagamentos) e o provedor de hospedagem <strong>Bronxys Host</strong>, onde ficam os arquivos do Bot. Seu nome de exibição aparece para os outros jogadores da mesma mesa. Poderemos divulgar dados se houver ordem legal.</p>
+<p>Não vendemos nem alugamos dados pessoais. Os dados circulam apenas entre os serviços necessários para o Bot funcionar: o <strong>Discord</strong> (login e verificação de membros, conforme a política dele), o <strong>Mercado Pago</strong> (pagamentos) e o provedor de hospedagem <strong>Bronxys Host</strong>, onde ficam os arquivos do Bot. Seu nome de exibição aparece para os outros jogadores e espectadores da mesma mesa e, no UNO, as cartas da sua mão aparecem para os espectadores. Poderemos divulgar dados se houver ordem legal.</p>
 
 <h2>6. Armazenamento, retenção e segurança</h2>
 <p>Adotamos medidas razoáveis para proteger os dados, como login com Discord, verificação de membro do servidor, links temporários, identificadores em hash e limite de tentativas, mas nenhum sistema é totalmente seguro. Os dados temporários são descartados conforme descrito acima. A contagem de vitórias, os vínculos de canais e os dados da licença são mantidos até você ou o administrador do servidor pedirem a exclusão, ou até o Bot ser encerrado.</p>

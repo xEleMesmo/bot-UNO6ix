@@ -21,17 +21,18 @@ a{color:var(--ac)}
 <body>
 <main>
 <h1>Termos de Serviço</h1>
-<p class="mut">BOT6ix, bot de jogos para Discord (UNO6ix e Magnata Brasil) · Versão do bot: V2.21 · Última atualização: 6 de dezembro de 2026</p>
+<p class="mut">BOT6ix, bot de jogos para Discord (UNO6ix e Magnata Brasil) · Versão do bot: V2.46 · Última atualização: 11 de dezembro de 2026</p>
 
 <p>Ao adicionar ou usar o BOT6ix (“Bot”), seja no Discord ou nas páginas do jogo no navegador, você concorda com estes Termos de Serviço. Se não concordar, não utilize o Bot.</p>
 
 <h2>1. O que é o Bot</h2>
 <p>O BOT6ix oferece dois jogos para servidores do Discord:</p>
 <ul>
-<li><strong>UNO6ix</strong> (UNO): partidas de 2 a 10 jogadores, por comandos e botões no Discord e também por uma <strong>sala no navegador</strong> aberta por um link pessoal e temporário. Tem os modos <strong>Tradicional</strong> e <strong>Com Poderes</strong> (cartas Raio, Bomba e Escudo), cartas Combo, figurinhas de reação, sons, temas visuais (como o de Natal) e ranking de vitórias por servidor.</li>
-<li><strong>Magnata Brasil</strong>: jogo de tabuleiro de compra e venda de cidades brasileiras, de 2 a 6 jogadores, jogado em uma <strong>mesa no navegador</strong> aberta pelo link publicado pelo Bot no canal. Inclui leilão, negociação entre jogadores, hipoteca, construção de casas e hotéis, cartas de Sorte ou Revés e animações.</li>
+<li><strong>UNO6ix (UNO):</strong> partidas de 2 a 10 jogadores, <strong>jogadas somente no navegador</strong>, em uma mesa aberta pelo botão “Abrir mesa” do painel no Discord. No Discord ficam apenas os botões Abrir mesa, Resetar mesa, Sair e RANK. Tem os modos Tradicional e Com Poderes (cartas Raio, Bomba e Escudo), cartas Combo, figurinhas de reação, sons, temas visuais (como o de Natal) e ranking de vitórias por servidor. Quem abre a mesa sem estar jogando entra como <strong>espectador</strong> e pode assistir à partida.</li>
+<li><strong>Magnata Brasil:</strong> jogo de tabuleiro de compra e venda de cidades brasileiras, de 2 a 6 jogadores, jogado em uma mesa no navegador aberta pelo link publicado pelo Bot no canal. Inclui leilão, negociação entre jogadores, hipoteca, construção de casas e hotéis, pagamento de aluguel, falência, cartas de Sorte ou Revés e animações.</li>
 </ul>
 <p>Nos dois jogos podem existir jogadores controlados pelo Bot (“bots”), que só podem ser adicionados ou removidos pelo responsável pelo Bot.</p>
+<p>Nos dois jogos há tempo limite para cada jogada. Quando o tempo acaba, o jogo pode executar uma ação automática em seu nome (por exemplo, rolar os dados, pagar um aluguel, mandar uma cidade a leilão ou aplicar uma penalidade).</p>
 <p>É um projeto independente, sem qualquer vínculo com a Discord Inc., com o Mercado Pago, com a Mattel (detentora da marca UNO) ou com os fabricantes de jogos de tabuleiro comerciais. O Magnata Brasil tem nome, tabuleiro, valores, cartas e arte próprios.</p>
 
 <h2>2. Quem pode usar</h2>
@@ -41,20 +42,23 @@ a{color:var(--ac)}
 <p>Ao entrar em um servidor, o Bot solicita o cargo de administrador para funcionar. Ele usa essas permissões apenas para os jogos: enviar e gerenciar as mensagens das mesas e partidas, marcar jogadores, exibir o ranking, mostrar a foto do vencedor e conferir se quem abre uma página do jogo é membro do servidor. Ao adicionar o Bot, o administrador do servidor autoriza essas ações.</p>
 <ul>
 <li><strong>Um jogo por canal:</strong> cada canal fica vinculado a um único jogo (UNO ou Magnata Brasil) a partir da primeira mesa instalada. Somente administradores do servidor instalam mesas, e somente o responsável pelo Bot pode trocar o jogo de um canal já vinculado.</li>
+<li><strong>Resetar mesa:</strong> o botão “Resetar mesa” pede confirmação e encerra a mesa, inclusive uma partida em andamento. Pode ser usado pelo dono da mesa, por administradores do servidor e pelo responsável pelo Bot.</li>
 <li><strong>Limpeza automática:</strong> em todo canal com mesa instalada, o Bot apaga automaticamente qualquer mensagem que não seja um comando ou uma ação do jogo, inclusive mensagens de membros, administradores e outros bots. Depois de um pagamento aprovado, o Bot também limpa o canal onde a compra foi feita e deixa apenas o aviso de pagamento e a mesa. Use canais dedicados aos jogos. O Bot só apaga mensagens de canais com mesa ou quando alguém com permissão usa o comando de limpeza.</li>
 </ul>
 
 <h2>4. Páginas do jogo no navegador</h2>
 <ul>
-<li><strong>UNO:</strong> o link é <strong>pessoal e temporário</strong>. Ele só funciona para quem está no canal onde foi gerado e, quando o login com Discord está ativado, só para a conta dona do link. Gerar um novo link invalida o anterior, e os links expiram automaticamente depois de algumas horas.</li>
-<li><strong>Magnata Brasil:</strong> a mesa tem um link único, mas só entra quem <strong>faz login com o Discord e é membro do servidor</strong> onde a mesa foi criada. Quem não é membro tem o acesso recusado. Cada pessoa joga com a própria conta do Discord, cujo nome aparece para os outros jogadores.</li>
+<li><strong>UNO:</strong> o botão “Abrir mesa” leva a um link fixo da mesa do canal. Ao abrir, o Discord confirma quem é você, e só entra quem é membro do servidor e consegue ver o canal da mesa. Depois do login, o Bot cria um acesso pessoal para o seu aparelho, que expira automaticamente depois de algumas horas. Quem receber o link e não for do servidor tem o acesso recusado.</li>
+<li><strong>Magnata Brasil:</strong> a mesa tem um link único, mas só entra quem faz login com o Discord e é membro do servidor onde a mesa foi criada. Quem não é membro tem o acesso recusado. Cada pessoa joga com a própria conta do Discord, cujo nome aparece para os outros jogadores.</li>
 <li>Se o jogador sair do servidor ou perder acesso ao canal, o acesso é bloqueado.</li>
-<li>No UNO, cada jogador vê apenas a própria mão. Não tente acessar informações de outros jogadores, se passar por outra pessoa ou burlar essas proteções.</li>
+<li><strong>Espectadores no UNO:</strong> quem abre a mesa sem estar jogando assiste à partida e <strong>vê as cartas de todos os jogadores</strong>. Quem joga vê apenas a própria mão e o verso das cartas dos outros. Ao jogar, você aceita que espectadores vejam a sua mão.</li>
+<li>Não tente se passar por outra pessoa nem burlar essas proteções.</li>
 </ul>
 
 <h2>5. Regras de uso</h2>
 <ul>
 <li>Não use o Bot, as figurinhas, as negociações ou os jogos para assediar, ofender ou prejudicar outras pessoas.</li>
+<li>Não use a visão de espectador, uma segunda conta ou qualquer outro meio para passar informações sobre as cartas a quem está jogando ou obter vantagem.</li>
 <li>Não tente explorar falhas, sobrecarregar, copiar, alterar ou fazer engenharia reversa do Bot ou das páginas do jogo.</li>
 <li>Não use automações, scripts, contas falsas ou qualquer meio para obter vantagem indevida, inclusive no ranking.</li>
 <li>O dinheiro, as propriedades e os prêmios do Magnata Brasil são fictícios e não têm valor real; não podem ser vendidos, trocados por dinheiro ou usados para apostas.</li>
@@ -62,7 +66,7 @@ a{color:var(--ac)}
 </ul>
 
 <h2>6. Ranking e vitórias</h2>
-<p>O UNO6ix e o Magnata Brasil têm rankings próprios, separados por servidor, que contam as vitórias de jogadores humanos; vitórias de bots não entram. Ao fim de cada partida, o Bot anuncia o vencedor no canal com a foto de perfil dele. O responsável pelo Bot pode corrigir ou zerar o ranking de um servidor em caso de erro, fraude ou pedido do administrador do servidor.</p>
+<p>O UNO6ix e o Magnata Brasil têm rankings próprios, separados por servidor, que contam as vitórias de jogadores humanos; vitórias de bots não entram. O ranking é consultado pelo botão RANK. Ao fim de cada partida, o Bot anuncia o vencedor no canal com a foto de perfil dele. O responsável pelo Bot pode corrigir ou zerar o ranking de um servidor em caso de erro, fraude ou pedido do administrador do servidor.</p>
 
 <h2>7. Licença paga (VIP)</h2>
 <ul>
@@ -83,7 +87,7 @@ a{color:var(--ac)}
 <p>Na máxima extensão permitida pela lei, o responsável pelo Bot não responde por danos indiretos, perda de partidas, de pontuação ou de progresso no jogo, nem por problemas decorrentes do uso do Bot ou de falhas de serviços de terceiros, como o Discord, o Mercado Pago e a hospedagem. Isso não limita direitos que a lei garante ao consumidor.</p>
 
 <h2>11. Privacidade</h2>
-<p>O tratamento de dados é descrito na <a href="politica-de-privacidade.html">Política de Privacidade</a>, que faz parte destes Termos.</p>
+<p>O tratamento de dados é descrito na Política de Privacidade, que faz parte destes Termos.</p>
 
 <h2>12. Alterações</h2>
 <p>Estes Termos podem ser atualizados a qualquer momento, por exemplo quando os jogos ganharem novos recursos. A data e a versão do bot no topo indicam a edição vigente. O uso continuado do Bot após a alteração significa que você aceita os novos Termos.</p>
