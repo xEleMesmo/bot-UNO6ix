@@ -1,9 +1,11 @@
 # BOT6ix
 
-Bot de jogos para Discord com dois jogos. Versão atual: **V2.59**.
+Bot de jogos para Discord com dois jogos. Versão atual: **V2.60**.
 
 - **UNO6ix** (`!uno`): UNO jogado no navegador, em uma mesa aberta pelo botão "Abrir mesa" do painel no Discord (entrada com Discord ou com apelido), com modos Tradicional e Com Poderes, modo dupla (2 contra 2) com 4 jogadores e rank duplas separado, espectadores e ranking por servidor.
 - **Magnata Brasil** (`!banco`): jogo de tabuleiro de compra e venda de cidades brasileiras, jogado numa mesa no navegador, com entrada pelo Discord ou por apelido.
+
+As duas mesas têm um **chat** no navegador (botão 💬, desde a V2.60) para quem não está em call.
 
 ## Documentos
 
