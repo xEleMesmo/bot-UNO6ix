@@ -1,9 +1,11 @@
 # BOT6ix
 
-Bot de jogos para Discord com dois jogos. Versão atual: **V2.69**.
+Bot de jogos para Discord com dois jogos. Versão atual: **V2.70**.
 
 - **UNO6ix** (`!uno`): UNO jogado no navegador, em uma mesa aberta pelo botão "Abrir mesa" do painel no Discord (entrada com Discord ou com apelido), com modos Tradicional e Com Poderes, modo dupla (2 contra 2) com 4 jogadores e rank duplas separado, espectadores e ranking por servidor.
 - **Magnata Brasil** (`!banco`): jogo de tabuleiro de compra e venda de cidades brasileiras, jogado numa mesa no navegador, com entrada pelo Discord ou por apelido.
+
+Desde a V2.70 há também um **painel no navegador** (`/painel`) para Administradores ou quem tem "Gerenciar Servidor": boas-vindas com cartão de imagem, despedida, cargo automático ao entrar e painel de cargos com botões (idade, estado e outros).
 
 As duas mesas têm um **chat** no navegador (botão 💬, desde a V2.60) para quem não está em call.
 
@@ -16,4 +18,4 @@ Contato: jrcopa13@gmail.com
 
 ## Perfil e loja (V2.55)
 
-Quem joga entrando com o Discord ganha XP e moedas ao terminar partidas, sobe de nível, completa missões diárias e conquistas e pode comprar itens visuais na loja. Comandos de barra: `/perfil`, `/xp`, `/level`, `/loja`, `/diario`, `/missoes`, `/conquistas`, `/frase` e `/rank`. Um administrador escolhe o canal desses comandos com `!canalbot` (só 1 por servidor). Lista de comandos: http://br2.bronxyshost.com:4107/comandos
+Quem joga entrando com o Discord ganha XP e moedas ao terminar partidas, sobe de nível, completa missões diárias e conquistas e pode comprar itens visuais na loja. Comandos de barra: `/perfil`, `/xp`, `/level`, `/loja`, `/diario`, `/missoes`, `/conquistas`, `/frase` e `/rank`, além de `/painel` para administradores. Um administrador escolhe o canal desses comandos com `!canalbot` (só 1 por servidor). Lista de comandos: http://br2.bronxyshost.com:4107/comandos
