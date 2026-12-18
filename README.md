@@ -1,6 +1,6 @@
 # BOT6ix
 
-Bot de jogos para Discord com três jogos. Versão atual: **V3.12**.
+Bot de jogos para Discord com três jogos. Versão atual: **V3.13**.
 
 - **UNO6ix** (`/uno`): UNO jogado no navegador, em uma mesa aberta pelo botão "Abrir mesa" do painel no Discord (entrada com Discord ou com apelido), com modos Tradicional e Com Poderes, modo dupla (2 contra 2) com 4 jogadores e rank duplas separado, espectadores e ranking por servidor.
 - **Magnata Brasil** (`/banco`): jogo de tabuleiro de compra e venda de cidades brasileiras, jogado numa mesa no navegador, com entrada pelo Discord ou por apelido.
@@ -25,3 +25,5 @@ Quem joga entrando com o Discord ganha XP e moedas ao terminar partidas, sobe de
 Rank (V3.10): nos três jogos a vitória só conta com pelo menos 2 pessoas na partida (bots podem completar a mesa), tempo mínimo de partida (UNO 1 min, Magnata 5 min, MinhoKaos 2 min) e se quem venceu entrou com a conta do Discord e é membro do servidor da mesa — a mesma regra do XP e das moedas. Desde a V3.11 o anúncio de fim de partida só aparece quando a vitória conta; senão a mesa volta direto para a sala de espera.
 
 MinhoKaos no celular (V3.12): HUD mais compacto com o celular deitado e botão 🎛️ para cada pessoa ajustar o tamanho e a opacidade de cada botão do jogo; o ajuste fica salvo na conta do Discord.
+
+MinhoKaos (V3.13): uma tela só antes da partida, com a guerra animada no fundo, a mesa, os mapas e os botões 💬 Chat e 📖 Como jogar no topo; a antiga sala de espera saiu.
