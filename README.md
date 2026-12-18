@@ -1,6 +1,6 @@
 # BOT6ix
 
-Bot de jogos para Discord com três jogos. Versão atual: **V3.10**.
+Bot de jogos para Discord com três jogos. Versão atual: **V3.12**.
 
 - **UNO6ix** (`/uno`): UNO jogado no navegador, em uma mesa aberta pelo botão "Abrir mesa" do painel no Discord (entrada com Discord ou com apelido), com modos Tradicional e Com Poderes, modo dupla (2 contra 2) com 4 jogadores e rank duplas separado, espectadores e ranking por servidor.
 - **Magnata Brasil** (`/banco`): jogo de tabuleiro de compra e venda de cidades brasileiras, jogado numa mesa no navegador, com entrada pelo Discord ou por apelido.
@@ -22,4 +22,6 @@ Contato: jrcopa13@gmail.com
 
 Quem joga entrando com o Discord ganha XP e moedas ao terminar partidas, sobe de nível, completa missões diárias e conquistas e pode comprar itens visuais na loja. Comandos de barra: `/perfil`, `/xp`, `/level`, `/loja`, `/diario`, `/missoes`, `/conquistas`, `/frase`, `/rank` e `/lembrardiario` (lembrete do /diario por mensagem privada à meia-noite), além de `/painel` para administradores. Um administrador escolhe o canal desses comandos com `/canalbot` (só 1 por servidor); nesse canal fica a mensagem "📖 Comandos do BOT6ix", que é editada no painel em 📢 Mensagens automáticas. Lista de comandos: http://br2.bronxyshost.com:4107/comandos
 
-Rank (V3.10): nos três jogos a vitória só conta com pelo menos 2 pessoas na partida (bots podem completar a mesa), tempo mínimo de partida (UNO 1 min, Magnata 5 min, MinhoKaos 2 min) e se quem venceu entrou com a conta do Discord e é membro do servidor da mesa — a mesma regra do XP e das moedas.
+Rank (V3.10): nos três jogos a vitória só conta com pelo menos 2 pessoas na partida (bots podem completar a mesa), tempo mínimo de partida (UNO 1 min, Magnata 5 min, MinhoKaos 2 min) e se quem venceu entrou com a conta do Discord e é membro do servidor da mesa — a mesma regra do XP e das moedas. Desde a V3.11 o anúncio de fim de partida só aparece quando a vitória conta; senão a mesa volta direto para a sala de espera.
+
+MinhoKaos no celular (V3.12): HUD mais compacto com o celular deitado e botão 🎛️ para cada pessoa ajustar o tamanho e a opacidade de cada botão do jogo; o ajuste fica salvo na conta do Discord.
