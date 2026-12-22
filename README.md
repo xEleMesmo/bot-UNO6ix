@@ -1,9 +1,9 @@
 # BOT6ix
 
-Bot de jogos para Discord com três jogos. Versão atual: **V3.25**.
+Bot de jogos para Discord com três jogos. Versão atual: **V3.26**.
 
-- **UNO6ix** (`/uno`): UNO jogado no navegador, em uma mesa aberta pelo botão "Abrir mesa" do painel no Discord (entrada com Discord ou com apelido), com modos Tradicional e Com Poderes, modo dupla (2 contra 2) com 4 jogadores e rank duplas separado, espectadores e ranking por servidor.
-- **Magnata Brasil** (`/banco`): jogo de tabuleiro de compra e venda de cidades brasileiras, jogado numa mesa no navegador, com entrada pelo Discord ou por apelido.
+- **UNO6ix** (`/uno`): UNO jogado no navegador, em uma mesa aberta pelo botão "Abrir mesa" do painel no Discord (entrada com Discord ou com apelido), com modos Tradicional e Com Poderes (desde a V3.26 o 🎯 Combo leva junto o Raio e a Bomba da mesma cor), modo dupla (2 contra 2) com 4 jogadores e rank duplas separado, espectadores e ranking por servidor.
+- **Magnata Brasil** (`/banco`): jogo de tabuleiro de compra e venda de cidades brasileiras, jogado numa mesa no navegador, com entrada pelo Discord ou por apelido (desde a V3.26 as cartas de Sorte ou Revés que mandam avançar até uma casa levam o peão de avião).
 - **MinhoKaos** (`/minhokaos`, desde a V3.07): guerra de minhocas por vez no navegador, de 2 a 10 jogadores, com bazuca, granada, escopeta, pistola e armas especiais, terreno que se destrói, vento, água que sobe e 5 mapas (o mapa cresce com o número de jogadores; desde a V3.23 os mapas são mais largos, as explosões empurram menos e dá para pular de rampas, beiradas e encostado em paredes; desde a V3.24 há o 🚁 helicóptero, comprado no Arsenal, e as minhocas não se atravessam; desde a V3.25 os tiros batem no corpo inteiro da minhoca e granadas quicam nela). Entrada **só com o Discord** e só para membros do servidor; armas especiais (compradas uma vez, ficam para sempre), cores, chapéus e personagens das minhocas saem das moedas do perfil, no 🛒 Arsenal da página do jogo. Bots só podem ser adicionados pelo criador do bot.
   - Controles (V3.08): no computador, o mouse mira, segurar o clique e soltar atira, o botão direito abre as armas, `Espaço` pula e `1`–`0` escolhem a arma; no celular e no tablet, botões na tela.
 
