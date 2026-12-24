@@ -2,7 +2,7 @@
 
 Bot de jogos para Discord com quatro jogos. Desde a V3.31 todo o sistema por trás do bot roda em Rust (mais rápido e leve; perfis, moedas, ranks e itens continuam os mesmos). Desde a V3.29 o bot acompanha o próprio uso de memória (registro sem dados pessoais, guardado por 14 dias). Desde a V3.28 o UNO6ix e o Magnata Brasil têm o botão ⚙️ de qualidade do visual (Automático, Baixa, Média, Alta), salvo no aparelho.
 
-Versão atual: **V3.39**.
+Versão atual: **V3.40**.
 
 - **UNO6ix** (`/uno`): UNO jogado no navegador, em uma mesa aberta pelo botão "Abrir mesa" do painel no Discord (entrada com Discord ou com apelido), com modos Tradicional e Com Poderes (desde a V3.26 o 🎯 Combo leva junto o Raio e a Bomba da mesma cor), modo dupla (2 contra 2) com 4 jogadores e rank duplas separado, espectadores e ranking por servidor.
 - **Magnata Brasil** (`/banco`): jogo de tabuleiro de compra e venda de cidades brasileiras, jogado numa mesa no navegador, com entrada pelo Discord ou por apelido (desde a V3.26 as cartas de Sorte ou Revés que mandam avançar até uma casa levam o peão de avião; desde a V3.27 quem faliu vira torcida, com confete, balões, aplausos e a escolha de por quem torcer, e deixa de ver "Minhas cidades" e o histórico).
@@ -17,6 +17,8 @@ As mesas têm um **chat** no navegador (botão 💬, desde a V2.60) para quem n�
 Desde a V3.38 a MiniRoça tem música, efeitos sonoros, vozes dos bichos e sons da natureza (volumes em ⚙️ Ajustes; botão ou tecla `M` para calar), e a `/loja` ganhou bordas, pinos, efeitos de vitória, títulos e banners com cenário para o `/perfil`, quatro deles animados.
 
 Desde a V3.39 dá para curtir a roça dos vizinhos na MiniRoça (uma vez por dia em cada uma, com moedas e XP para o dono), as vozes dos bichos são gravações reais (créditos em ⚙️ Ajustes) e o `/play` da rádio aceita links de playlist, álbum ou música do Spotify.
+
+Desde a V3.40 a MiniRoça tem pescaria (com iscas que voltam com o tempo), o caminhão da feira (5 caixas por dia para encher), a Cozinha regional, feijão e açaí, 5 missões por dia e tempos de produção bem menores.
 
 ## Documentos
 
