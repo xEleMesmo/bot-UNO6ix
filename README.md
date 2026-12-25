@@ -2,7 +2,7 @@
 
 Bot de jogos para Discord com quatro jogos. Desde a V3.31 todo o sistema por trás do bot roda em Rust (mais rápido e leve; perfis, moedas, ranks e itens continuam os mesmos). Desde a V3.29 o bot acompanha o próprio uso de memória (registro sem dados pessoais, guardado por 14 dias). Desde a V3.28 o UNO6ix e o Magnata Brasil têm o botão ⚙️ de qualidade do visual (Automático, Baixa, Média, Alta), salvo no aparelho.
 
-Versão atual: **V3.43**.
+Versão atual: **V3.44**.
 
 - **UNO6ix** (`/uno`): UNO jogado no navegador, em uma mesa aberta pelo botão "Abrir mesa" do painel no Discord (entrada com Discord ou com apelido), com modos Tradicional e Com Poderes (desde a V3.26 o 🎯 Combo leva junto o Raio e a Bomba da mesma cor), modo dupla (2 contra 2) com 4 jogadores e rank duplas separado, espectadores e ranking por servidor.
 - **Magnata Brasil** (`/banco`): jogo de tabuleiro de compra e venda de cidades brasileiras, jogado numa mesa no navegador, com entrada pelo Discord ou por apelido (desde a V3.26 as cartas de Sorte ou Revés que mandam avançar até uma casa levam o peão de avião; desde a V3.27 quem faliu vira torcida, com confete, balões, aplausos e a escolha de por quem torcer, e deixa de ver "Minhas cidades" e o histórico).
@@ -22,7 +22,7 @@ Desde a V3.40 a MiniRoça tem pescaria (com iscas que voltam com o tempo), o cam
 
 Desde a V3.41 a casa, o celeiro, a horta, o quadro de pedidos e a placa dos vizinhos também mudam de lugar no modo Editar, que mostra a grade de blocos do chão e o tamanho de cada item.
 
-Desde a V3.42 o botão Colher rega tudo, colhe todas as plantas e coleta de todos os animais de uma vez, e o menu ☰ reúne Mercado, Troféus, Vizinhos, Editar, Ajustes e som.
+Desde a V3.44 o botão Regar permite regar um por um ou tudo de uma vez, e o botão Coletar colhe todas as plantas, coleta de todos os animais e abre a pescaria. O menu ☰ reúne Mercado, Troféus, Vizinhos, Editar, Ajustes e som.
 
 Desde a V3.43 o 3D da MiniRoça tem luz por horário, céu com nuvens, tepuis no horizonte, plantas com folhas reais e um nível de qualidade Ultra opcional.
 
