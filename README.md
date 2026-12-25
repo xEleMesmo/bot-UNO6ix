@@ -2,7 +2,7 @@
 
 Bot de jogos para Discord com quatro jogos. Desde a V3.31 todo o sistema por trás do bot roda em Rust (mais rápido e leve; perfis, moedas, ranks e itens continuam os mesmos). Desde a V3.29 o bot acompanha o próprio uso de memória (registro sem dados pessoais, guardado por 14 dias). Desde a V3.28 o UNO6ix e o Magnata Brasil têm o botão ⚙️ de qualidade do visual (Automático, Baixa, Média, Alta), salvo no aparelho.
 
-Versão atual: **V3.49**.
+Versão atual: **V3.51**.
 
 - **UNO6ix** (`/uno`): UNO jogado no navegador, em uma mesa aberta pelo botão "Abrir mesa" do painel no Discord (entrada com Discord ou com apelido), com modos Tradicional e Com Poderes (desde a V3.26 o 🎯 Combo leva junto o Raio e a Bomba da mesma cor), modo dupla (2 contra 2) com 4 jogadores e rank duplas separado, espectadores e ranking por servidor.
 - **Magnata Brasil** (`/banco`): jogo de tabuleiro de compra e venda de cidades brasileiras, jogado numa mesa no navegador, com entrada pelo Discord ou por apelido (desde a V3.26 as cartas de Sorte ou Revés que mandam avançar até uma casa levam o peão de avião; desde a V3.27 quem faliu vira torcida, com confete, balões, aplausos e a escolha de por quem torcer, e deixa de ver "Minhas cidades" e o histórico).
@@ -37,6 +37,18 @@ Desde a V3.47:
 
 Desde a V3.48 o canal da rádio tem uma mensagem fixa com botões para continuar a lista anterior, limpar a lista ou pedir uma música, e o painel da música tocando também tem o botão Limpar lista.
 
+Desde a V3.50:
+
+- **Álbum de figurinhas** (`/album` e `/trocar`): 36 figurinhas dos quatro jogos, ganhas em pacotes ao jogar. As repetidas podem ser trocadas com outra pessoa ou vendidas por moedas do Bot. Completar uma página ou o álbum dá prêmios.
+- **Magnata Brasil:** a Parada Livre virou a Roda da Sorte, uma roleta com 8 resultados que todos da mesa veem girar. Desde a V3.51, nenhuma fatia cobra dinheiro.
+- **MiniRoça:** banquinha para vender aos vizinhos, mutirão da semana (quando a equipe inteira termina a tarefa, todos ganham), pacotes de iscas à venda e canteiros novos com preço fixo.
+
+Desde a V3.51:
+
+- **UNO6ix:** quem assiste vê só o verso das cartas.
+- **UNO6ix e Magnata Brasil:** para valer XP, moedas e rank, a partida precisa de pelo menos 2 pessoas que entraram com o Discord. Apelidos continuam podendo jogar.
+- **MiniRoça:** atalhos de inspeção da página bloqueados, como nos outros jogos.
+
 ## Documentos
 
 - [Termos de Serviço](https://xelemesmo.github.io/bot-UNO6ix/termos-de-servico.html)
@@ -46,7 +58,7 @@ Contato: jrcopa13@gmail.com
 
 ## Perfil e loja (V2.55)
 
-Quem joga entrando com o Discord ganha XP e moedas ao terminar partidas, sobe de nível, completa missões diárias e conquistas e pode comprar itens visuais na loja. Comandos de barra: `/perfil`, `/xp`, `/level`, `/loja`, `/diario`, `/missoes`, `/conquistas`, `/frase`, `/rank`, `/temporada` e `/lembrardiario` (lembrete do /diario por mensagem privada à meia-noite), além de `/painel` para administradores. Um administrador escolhe o canal desses comandos com `/canalbot` (só 1 por servidor); nesse canal fica a mensagem "📖 Comandos do BOT6ix", que é editada no painel em 📢 Mensagens automáticas. Desde a V3.24, `/canalnovidades` (adm) define o canal onde o bot publica o que mudou em cada versão nova. Lista de comandos: http://br2.bronxyshost.com:4107/comandos (desde a V3.20, clicar num comando copia ele).
+Quem joga entrando com o Discord ganha XP e moedas ao terminar partidas, sobe de nível, completa missões diárias e conquistas e pode comprar itens visuais na loja. Comandos de barra: `/perfil`, `/xp`, `/level`, `/loja`, `/diario`, `/missoes`, `/conquistas`, `/frase`, `/rank`, `/temporada`, `/album`, `/trocar` e `/lembrardiario` (lembrete do /diario por mensagem privada à meia-noite), além de `/painel` para administradores. Um administrador escolhe o canal desses comandos com `/canalbot` (só 1 por servidor); nesse canal fica a mensagem "📖 Comandos do BOT6ix", que é editada no painel em 📢 Mensagens automáticas. Desde a V3.24, `/canalnovidades` (adm) define o canal onde o bot publica o que mudou em cada versão nova. Lista de comandos: http://br2.bronxyshost.com:4107/comandos (desde a V3.20, clicar num comando copia ele).
 
 Rank (V3.10): nos três jogos a vitória só conta com pelo menos 2 pessoas na partida (bots podem completar a mesa), tempo mínimo de partida (UNO 1 min, Magnata 5 min, MinhoKaos 2 min) e se quem venceu entrou com a conta do Discord e é membro do servidor da mesa — a mesma regra do XP e das moedas. Desde a V3.11 o anúncio de fim de partida só aparece quando a vitória conta; senão a mesa volta direto para a sala de espera.
 
