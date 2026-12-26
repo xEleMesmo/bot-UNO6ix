@@ -2,7 +2,7 @@
 
 Bot de jogos para Discord com quatro jogos. Desde a V3.31 todo o sistema por trás do bot roda em Rust (mais rápido e leve; perfis, moedas, ranks e itens continuam os mesmos). Desde a V3.29 o bot acompanha o próprio uso de memória (registro sem dados pessoais, guardado por 14 dias). Desde a V3.28 o UNO6ix e o Magnata Brasil têm o botão ⚙️ de qualidade do visual (Automático, Baixa, Média, Alta), salvo no aparelho.
 
-Versão atual: **V3.51**.
+Versão atual: **V3.52**.
 
 - **UNO6ix** (`/uno`): UNO jogado no navegador, em uma mesa aberta pelo botão "Abrir mesa" do painel no Discord (entrada com Discord ou com apelido), com modos Tradicional e Com Poderes (desde a V3.26 o 🎯 Combo leva junto o Raio e a Bomba da mesma cor), modo dupla (2 contra 2) com 4 jogadores e rank duplas separado, espectadores e ranking por servidor.
 - **Magnata Brasil** (`/banco`): jogo de tabuleiro de compra e venda de cidades brasileiras, jogado numa mesa no navegador, com entrada pelo Discord ou por apelido (desde a V3.26 as cartas de Sorte ou Revés que mandam avançar até uma casa levam o peão de avião; desde a V3.27 quem faliu vira torcida, com confete, balões, aplausos e a escolha de por quem torcer, e deixa de ver "Minhas cidades" e o histórico).
@@ -48,6 +48,14 @@ Desde a V3.51:
 - **UNO6ix:** quem assiste vê só o verso das cartas.
 - **UNO6ix e Magnata Brasil:** para valer XP, moedas e rank, a partida precisa de pelo menos 2 pessoas que entraram com o Discord. Apelidos continuam podendo jogar.
 - **MiniRoça:** atalhos de inspeção da página bloqueados, como nos outros jogos.
+
+Desde a V3.52, três jogos de chat novos:
+
+- **Palavra do Dia** (`/palavradodia`): uma palavra por dia, com 5 letras ou mais, igual para todos. Só a pessoa vê as próprias tentativas. `/canalpalavra` deixa uma mensagem fixa que se renova todo dia.
+- **Quiz** (`/quiz`): o administrador define o canal e qualquer pessoa começa escolhendo um tema. Perguntas com 4 botões e 7 temas. Cada pessoa responde uma vez e quem acerta mais rápido ganha mais pontos.
+- **Bomba** (`/bomba`): na sua vez, escreva uma palavra que tenha o pedaço sorteado. O bot cuida do cargo de quem está na partida, limpa o canal no fim e abre uma mesa nova.
+
+Nos três, o comando do administrador já configura o canal: fecha o chat, coloca a descrição com a explicação do jogo e publica a mensagem. A opção `remover` deixa o canal como era.
 
 ## Documentos
 
