@@ -2,7 +2,7 @@
 
 Bot de jogos para Discord com quatro jogos. Desde a V3.31 todo o sistema por trás do bot roda em Rust (mais rápido e leve; perfis, moedas, ranks e itens continuam os mesmos). Desde a V3.29 o bot acompanha o próprio uso de memória (registro sem dados pessoais, guardado por 14 dias). Desde a V3.28 o UNO6ix e o Magnata Brasil têm o botão ⚙️ de qualidade do visual (Automático, Baixa, Média, Alta), salvo no aparelho.
 
-Versão atual: **V3.53**.
+Versão atual: **V3.54**.
 
 - **UNO6ix** (`/uno`): UNO jogado no navegador, em uma mesa aberta pelo botão "Abrir mesa" do painel no Discord (entrada com Discord ou com apelido), com modos Tradicional e Com Poderes (desde a V3.26 o 🎯 Combo leva junto o Raio e a Bomba da mesma cor), modo dupla (2 contra 2) com 4 jogadores e rank duplas separado, espectadores e ranking por servidor.
 - **Magnata Brasil** (`/banco`): jogo de tabuleiro de compra e venda de cidades brasileiras, jogado numa mesa no navegador, com entrada pelo Discord ou por apelido (desde a V3.26 as cartas de Sorte ou Revés que mandam avançar até uma casa levam o peão de avião; desde a V3.27 quem faliu vira torcida, com confete, balões, aplausos e a escolha de por quem torcer, e deixa de ver "Minhas cidades" e o histórico).
@@ -35,7 +35,7 @@ Desde a V3.47:
 - **MinhoKaos:** modo times, de 2 contra 2 a 5 contra 5, e bots que usam armas especiais.
 - **MiniRoça:** presentes entre vizinhos e um guia de primeiros passos para quem está começando.
 
-Desde a V3.48 o canal da rádio tem uma mensagem fixa com botões para continuar a lista anterior, limpar a lista ou pedir uma música, e o painel da música tocando também tem o botão Limpar lista.
+Desde a V3.48 o canal da rádio tem uma mensagem fixa com botões para continuar a lista anterior, limpar a lista ou pedir uma música, e desde a V3.54 o painel da música tocando tem o botão Pausar, e a Lista tem um menu para tirar uma música e o botão Limpar lista.
 
 Desde a V3.50:
 
