@@ -2,7 +2,7 @@
 
 Bot de jogos para Discord com oito jogos no navegador, além dos jogos de chat. Desde a V3.31 todo o sistema por trás do bot roda em Rust (mais rápido e leve; perfis, moedas, ranks e itens continuam os mesmos). Desde a V3.29 o bot acompanha o próprio uso de memória (registro sem dados pessoais, guardado por 14 dias). Desde a V3.28 o UNO6ix e o Magnata Brasil têm o botão ⚙️ de qualidade do visual (Automático, Baixa, Média, Alta), salvo no aparelho.
 
-Versão atual: **V3.69**.
+Versão atual: **V3.70**.
 
 - **UNO6ix** (`/uno`): UNO jogado no navegador, em uma mesa aberta pelo botão "Abrir mesa" do painel no Discord (entrada com Discord ou com apelido), com modos Tradicional e Com Poderes (desde a V3.26 o 🎯 Combo leva junto o Raio e a Bomba da mesma cor), modo dupla (2 contra 2) com 4 jogadores e rank duplas separado, espectadores e ranking por servidor.
 - **Magnata Brasil** (`/banco`): jogo de tabuleiro de compra e venda de cidades brasileiras, jogado numa mesa no navegador, com entrada pelo Discord ou por apelido (desde a V3.26 as cartas de Sorte ou Revés que mandam avançar até uma casa levam o peão de avião; desde a V3.27 quem faliu vira torcida, com confete, balões, aplausos e a escolha de por quem torcer, e deixa de ver "Minhas cidades" e o histórico).
@@ -73,6 +73,8 @@ Desde a V3.53, os canais com o nome dos minijogos (anagrama, cincocoisas e music
 Desde a V3.65, na MiniRoça: canteiros extras sem limite, a partir do nível 1 e sempre pelo mesmo preço, iscas vendidas por unidade (desde a V3.66, só o que falta para encher as 10), botão Pescar na barra, pescaria com animação e peixes novos e celeiro mais alto. O regador automático saiu do Mercado, porque regar é de graça.
 
 Desde a V3.67, o Dominó tem o menu ☰ no topo (chat, som, guia e sair) e tempos de 5, 10, 15 ou 25 segundos por jogada.
+
+Desde a V3.70, na MiniRoça: balões com o desenho do que está pronto, plantar a mesma semente em todos os canteiros vazios, prêmio por dias seguidos (voltas de 14 dias), baú do dia, maestria por planta (medalhas e título de mestre) e preços do dia comparados com os de ontem. A página `/comandos` tem o login do Discord no topo e a lista completa, e a versão do bot aparece no canto de todas as páginas.
 
 Contato: jrcopa13@gmail.com
 
