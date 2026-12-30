@@ -2,7 +2,7 @@
 
 Bot de jogos para Discord com oito jogos no navegador, além dos jogos de chat. Desde a V3.31 todo o sistema por trás do bot roda em Rust (mais rápido e leve; perfis, moedas, ranks e itens continuam os mesmos). Desde a V3.29 o bot acompanha o próprio uso de memória (registro sem dados pessoais, guardado por 14 dias). Desde a V3.28 o UNO6ix e o Magnata Brasil têm o botão ⚙️ de qualidade do visual (Automático, Baixa, Média, Alta), salvo no aparelho.
 
-Versão atual: **V3.73**.
+Versão atual: **V3.74**.
 
 - **UNO6ix** (`/uno`): UNO jogado no navegador, em uma mesa aberta pelo botão "Abrir mesa" do painel no Discord (entrada com Discord ou com apelido), com modos Tradicional e Com Poderes (desde a V3.26 o 🎯 Combo leva junto o Raio e a Bomba da mesma cor), modo dupla (2 contra 2) com 4 jogadores e rank duplas separado, espectadores e ranking por servidor.
 - **Magnata Brasil** (`/banco`): jogo de tabuleiro de compra e venda de cidades brasileiras, jogado numa mesa no navegador, com entrada pelo Discord ou por apelido (desde a V3.26 as cartas de Sorte ou Revés que mandam avançar até uma casa levam o peão de avião; desde a V3.27 quem faliu vira torcida, com confete, balões, aplausos e a escolha de por quem torcer, e deixa de ver "Minhas cidades" e o histórico).
@@ -81,6 +81,8 @@ Desde a V3.71, o `/play` da rádio aceita playlists do YouTube (até 100 vídeos
 Desde a V3.72, na MiniRoça: clima que muda a cada 3 horas (a chuva rega tudo de graça), épocas de Natal e de São João e 4 cenários para a volta da roça (mata, lavrado de Roraima, beira de rio e praia).
 
 Desde a V3.73, cada mesa tem o botão 🔔 Me avise: quem ativa é marcado no canal quando alguém abre uma mesa daquele jogo (no máximo 1 aviso a cada 30 minutos). Stop, Agentes, Dominó, Sinuca e Cidade Dorme também têm missões do dia e conquistas.
+
+Desde a V3.74, o fim das partidas conta a história do jogo: resumo no UNO, gráfico do patrimônio no Magnata, replay em câmera lenta no MinhoKaos e placar da noite no Dominó, com revanche na hora e as mesmas duplas.
 
 Contato: jrcopa13@gmail.com
 
