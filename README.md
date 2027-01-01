@@ -2,7 +2,7 @@
 
 Bot de jogos para Discord com oito jogos no navegador, além dos jogos de chat. Desde a V3.31 todo o sistema por trás do bot roda em Rust (mais rápido e leve; perfis, moedas, ranks e itens continuam os mesmos). Desde a V3.29 o bot acompanha o próprio uso de memória (registro sem dados pessoais, guardado por 14 dias). Desde a V3.28 o UNO6ix e o Magnata Brasil têm o botão ⚙️ de qualidade do visual (Automático, Baixa, Média, Alta), salvo no aparelho.
 
-Versão atual: **V3.77**.
+Versão atual: **V3.78**.
 
 - **UNO6ix** (`/uno`): UNO jogado no navegador, em uma mesa aberta pelo botão "Abrir mesa" do painel no Discord (entrada com Discord ou com apelido), com modos Tradicional e Com Poderes (desde a V3.26 o 🎯 Combo leva junto o Raio e a Bomba da mesma cor), modo dupla (2 contra 2) com 4 jogadores e rank duplas separado, espectadores e ranking por servidor.
 - **Magnata Brasil** (`/banco`): jogo de tabuleiro de compra e venda de cidades brasileiras, jogado numa mesa no navegador, com entrada pelo Discord ou por apelido (desde a V3.26 as cartas de Sorte ou Revés que mandam avançar até uma casa levam o peão de avião; desde a V3.27 quem faliu vira torcida, com confete, balões, aplausos e a escolha de por quem torcer, e deixa de ver "Minhas cidades" e o histórico).
@@ -89,6 +89,8 @@ Desde a V3.75, a Sinuca tem três desafios por dia (1, 2 e 3 tacadas), o dono da
 Desde a V3.76, a MiniRoça tem cachorro ou gato de estimação, que passeia pela roça e acha um presentinho por dia. No Ano-Novo há contagem e fogos na MiniRoça e no UNO, e um presente no dia 1º na MiniRoça e no `/diario`.
 
 Desde a V3.77, o botão Coletar da MiniRoça também pega os produtos de todas as fábricas de uma vez, os 12 canteiros do centro se movem um por um e a roça tem Carnaval (enfeites, confete e produtos da época). O `/play` da rádio aceita também o link de um Mix do YouTube.
+
+Desde a V3.78, a MiniRoça tem caseiros (até 3, com nome, roupa e função), pets de guarda e duas temporadas de caça por mês, em que lobos (dias 5 a 9) ou javalis (dias 20 a 24) podem levar animais e plantas. Vale a partir do nível 5. A pessoa se protege com vigias, cerca de arame farpado, torre, refletor, espantalho e sino, ou espanta os bichos tocando neles. Há troféus e um rank dos defensores.
 
 Contato: jrcopa13@gmail.com
 
